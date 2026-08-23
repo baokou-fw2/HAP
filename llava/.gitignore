@@ -1,0 +1,17 @@
+# results / logs / answers
+logs/
+results/
+playground/data/eval/*/answers/
+playground/data/eval/*/results/
+playground/data/eval/*/*.jsonl
+playground/data/eval/*/*.json
+playground/data/eval/MME/answers/
+playground/data/eval/MME/*.txt
+
+# python
+__pycache__/
+*.pyc
+
+# data (large / external)
+playground/data/eval/scienceqa/test/
+playground/data/eval/gqa/eval/images/
