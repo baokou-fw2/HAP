@@ -204,11 +204,14 @@ The key components of HAP are implemented in:
 If you use HAP in your research, please cite our work:
 
 ```bibtex
-@inproceedings{hap2026emnlp,
-  title={HAP: Head-Adaptive Visual Token Pruning via Cross-Modal Alignment},
-  author={},
-  booktitle={EMNLP},
-  year={2026}
+@misc{sun2026hapheadadaptivevisualtoken,
+      title={HAP: Head-Adaptive Visual Token Pruning via Cross-Modal Alignment}, 
+      author={Yuanhao Sun and Huawei Ji and Yuan Jin and Cheng Deng and Luoyi Fu and Xinbing Wang},
+      year={2026},
+      eprint={2608.23921},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2608.23921}, 
 }
 ```
 
